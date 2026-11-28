@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>無名人の公式ホームページ</title>
+
+<style>
+body {
+    background: #ffffff;
+    color: #222222;
+    font-family: "MS PGothic", "Meiryo", sans-serif;
+    margin: 0;
+}
+
+header {
+    background: #eeeeee;
+    padding: 20px;
+    border-bottom: 3px double gray;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.layout {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+}
+
+nav {
+    width: 180px;
+    padding: 20px;
+    background: #f4f4f4;
+    border-right: 1px solid #cccccc;
+}
+
+nav a {
+    display: block;
+    margin-bottom: 15px;
+}
+
+main {
+    padding: 25px;
+    flex: 1;
+}
+
+a {
+    color: #0000cc;
+}
+
+a:hover {
+    color: red;
+}
+
+.profile {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.photo {
+    width: 180px;
+    height: 220px;
+    border: 1px solid gray;
+    background: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #999999;
+    margin: 25px 0;
+}
+
+.box {
+    border: 1px solid gray;
+    padding: 12px;
+    background: #fafafa;
+}
+
+footer {
+    border-top: 1px solid gray;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>無名人の公式ホームページ</h1>
+<p>ようこそ。特に有名ではない人の公式サイトです。</p>
+</header>
+
+<div class="layout">
+
+<nav>
+<h3>MENU</h3>
+
+<a href="#profile">プロフィール</a>
+<a href="#activity">活動内容</a>
+<a href="#works">作品</a>
+<a href="#news">更新履歴</a>
+<a href="#contact">お問い合わせ</a>
+
+<hr>
+
+<p>リンク</p>
+<a href="#top">トップページ</a>
+</nav>
+
+<main id="top">
+
+<h2 id="profile">プロフィール</h2>
+
+<div class="profile">
+
+<div class="photo">
+プロフィール写真
+</div>
+
+<div>
+<p><b>名前：</b>あなたの名前</p>
+<p><b>職業：</b>一般人</p>
+<p><b>出身：</b>日本</p>
+<p><b>趣味：</b>ゲーム・PC</p>
+
+<p>
+普通に生活しています。
+</p>
+</div>
+
+</div>
+
+<hr>
+
+<h2 id="activity">活動内容</h2>
+
+<div class="box">
+<p>現在、特別な活動は行っておりません。</p>
+<p>今後の活動にご期待ください。</p>
+</div>
+
+<hr>
+
+<h2 id="works">作品</h2>
+
+<ul>
+<li>現在、代表作はありません。</li>
+<li>今後制作予定。</li>
+</ul>
+
+<hr>
+
+<h2 id="news">更新履歴</h2>
+
+<div class="box">
+
+<p>2026/11/28　ホームページ開設</p>
+<p>2026/11/28　プロフィール掲載</p>
+<p>2026/11/28　特に何もありません</p>
+
+</div>
+
+<hr>
+
+<h2 id="contact">お問い合わせ</h2>
+
+<p>
+お問い合わせは現在受け付けておりません。
+</p>
+
+<hr>
+
+<p>
+このサイトは本人によって運営されています。
+</p>
+
+<p>
+閲覧回数：
+<span id="counter">0</span>
+</p>
+
+</main>
+</div>
+
+<footer>
+Copyright © 2026 あなたの名前
+</footer>
+
+<script>
+let count = Number(localStorage.getItem("mySiteCount") || 0);
+count++;
+localStorage.setItem("mySiteCount", count);
+document.getElementById("counter").textContent = count;
+</script>
+
+</body>
+</html>
+
