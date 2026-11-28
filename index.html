@@ -3,48 +3,48 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>無名人の公式ホームページ</title>
 
 <style>
 body {
-    background: #ffffff;
-    color: #222222;
+    background: #fff;
+    color: #111;
     font-family: "MS PGothic", "Meiryo", sans-serif;
-    margin: 0;
+    margin: 8px;
 }
 
 header {
-    background: #eeeeee;
-    padding: 20px;
-    border-bottom: 3px double gray;
+    border-bottom: 3px double #777;
+    padding: 10px;
 }
 
-header h1 {
-    margin: 0;
+h1 {
     font-size: 30px;
 }
 
 .layout {
     display: flex;
-    max-width: 1000px;
-    margin: auto;
+    align-items: flex-start;
+    gap: 15px;
 }
 
 nav {
-    width: 180px;
-    padding: 20px;
-    background: #f4f4f4;
-    border-right: 1px solid #cccccc;
+    width: 170px;
+    min-width: 140px;
+    background: #eeeeee;
+    padding: 12px;
+    border: 1px solid #aaa;
 }
 
 nav a {
     display: block;
-    margin-bottom: 15px;
+    margin: 12px 0;
 }
 
 main {
-    padding: 25px;
     flex: 1;
+    min-width: 0;
 }
 
 a {
@@ -55,42 +55,55 @@ a:hover {
     color: red;
 }
 
+.section {
+    border: 1px solid #999;
+    padding: 15px;
+    margin: 20px 0;
+}
+
 .profile {
     display: flex;
     gap: 20px;
-    align-items: flex-start;
+    flex-wrap: wrap;
 }
 
 .photo {
     width: 180px;
     height: 220px;
-    border: 1px solid gray;
-    background: #eeeeee;
+    background: #eee;
+    border: 1px solid #888;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
 }
 
-hr {
-    border: 0;
-    border-top: 1px solid #999999;
-    margin: 25px 0;
+.photo img {
+    max-width: 100%;
+    max-height: 100%;
 }
 
-.box {
-    border: 1px solid gray;
-    padding: 12px;
-    background: #fafafa;
+marquee {
+    color: red;
+    font-weight: bold;
 }
 
 footer {
-    border-top: 1px solid gray;
+    border-top: 3px double #777;
     text-align: center;
+    margin-top: 30px;
     padding: 20px;
     font-size: 12px;
 }
 
+@media(max-width:600px) {
+    .layout {
+        flex-direction: column;
+    }
+    nav {
+        width: auto;
+    }
+}
 </style>
 </head>
 
@@ -98,112 +111,110 @@ footer {
 
 <header>
 <h1>無名人の公式ホームページ</h1>
-<p>ようこそ。特に有名ではない人の公式サイトです。</p>
+<marquee>ようこそ！ 特に何者でもない人のホームページへ！</marquee>
+<p>このサイトは本人によって運営されています。</p>
 </header>
 
 <div class="layout">
 
 <nav>
 <h3>MENU</h3>
-
 <a href="#profile">プロフィール</a>
-<a href="#activity">活動内容</a>
+<a href="#hobby">趣味</a>
 <a href="#works">作品</a>
 <a href="#news">更新履歴</a>
-<a href="#contact">お問い合わせ</a>
+<a href="#message">管理人の言葉</a>
 
 <hr>
 
-<p>リンク</p>
-<a href="#top">トップページ</a>
+<p><b>リンク</b></p>
+<a href="#top">トップへ戻る</a>
 </nav>
 
 <main id="top">
 
+<div class="section">
 <h2 id="profile">プロフィール</h2>
 
 <div class="profile">
-
 <div class="photo">
-プロフィール写真
+<img src="profile.jpg" alt="プロフィール写真">
 </div>
 
 <div>
-<p><b>名前：</b>あなたの名前</p>
+<p><b>名前：</b>無名人</p>
 <p><b>職業：</b>一般人</p>
 <p><b>出身：</b>日本</p>
-<p><b>趣味：</b>ゲーム・PC</p>
+<p><b>趣味：</b>ゲーム・PC・制作</p>
+<p><b>特技：</b>特にありません</p>
+</div>
+</div>
 
 <p>
-普通に生活しています。
+平凡な日常を送っている人間の公式サイトです。
+今後ともよろしくお願いいたします。
 </p>
 </div>
 
+<div class="section">
+<h2 id="hobby">趣味</h2>
+<ul>
+<li>ゲーム</li>
+<li>Roblox制作</li>
+<li>パソコン</li>
+<li>インターネット閲覧</li>
+<li>その他いろいろ</li>
+</ul>
 </div>
 
-<hr>
-
-<h2 id="activity">活動内容</h2>
-
-<div class="box">
-<p>現在、特別な活動は行っておりません。</p>
-<p>今後の活動にご期待ください。</p>
-</div>
-
-<hr>
-
+<div class="section">
 <h2 id="works">作品</h2>
 
 <ul>
-<li>現在、代表作はありません。</li>
-<li>今後制作予定。</li>
+<li>現在制作中</li>
+<li>今後公開予定</li>
 </ul>
 
-<hr>
-
-<h2 id="news">更新履歴</h2>
-
-<div class="box">
-
-<p>2026/11/28　ホームページ開設</p>
-<p>2026/11/28　プロフィール掲載</p>
-<p>2026/11/28　特に何もありません</p>
-
+<p>代表作ができる日をお待ちください。</p>
 </div>
 
-<hr>
+<div class="section">
+<h2 id="news">更新履歴</h2>
 
-<h2 id="contact">お問い合わせ</h2>
+<p>2026/11/28　ホームページ改装</p>
+<p>2026/11/28　公式サイト公開</p>
+<p>2026/11/28　管理人、サイトを作る</p>
+</div>
 
-<p>
-お問い合わせは現在受け付けておりません。
-</p>
-
-<hr>
-
-<p>
-このサイトは本人によって運営されています。
-</p>
+<div class="section">
+<h2 id="message">管理人の言葉</h2>
 
 <p>
-閲覧回数：
-<span id="counter">0</span>
+特に書くことがありません。
 </p>
+
+<p>
+しかし、ホームページは存在します。
+</p>
+
+<p>
+今後も更新する予定です。
+</p>
+</div>
+
+<div class="section">
+<h2>お知らせ</h2>
+<p>このサイトは現在発展途上です。</p>
+<p>更新頻度は管理人の気分によります。</p>
+</div>
 
 </main>
 </div>
 
 <footer>
-Copyright © 2026 あなたの名前
+<p>Copyright © 2026 無名人</p>
+<p>無断転載などはご遠慮ください。</p>
 </footer>
-
-<script>
-let count = Number(localStorage.getItem("mySiteCount") || 0);
-count++;
-localStorage.setItem("mySiteCount", count);
-document.getElementById("counter").textContent = count;
-</script>
 
 </body>
 </html>
-
